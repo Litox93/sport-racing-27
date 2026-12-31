@@ -207,6 +207,21 @@
    "partes": [
     "patches/patch-59.zip"
    ]
+  },
+  {
+   "numero": 60,
+   "precisa": 59,
+   "titulo": "Pistas de drift e de drag",
+   "notas": [
+    "Três pistas de drift verdadeiras: Ebisu Minami, Meihan e Irwindale",
+    "Três retas oficiais de drag: Santa Pod, Pomona e Tierp Arena",
+    "No drift, as zonas amarelas do chão valem o dobro"
+   ],
+   "tamanho": 3665469,
+   "sha256": "91d93130297483999e654f056d9b97135a6b63a9f0955968dfdca653b4b8fde2",
+   "partes": [
+    "patches/patch-60.zip"
+   ]
   }
  ]
 }
