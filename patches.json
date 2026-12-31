@@ -115,6 +115,22 @@
    "partes": [
     "patches/patch-53.zip"
    ]
+  },
+  {
+   "numero": 54,
+   "precisa": 53,
+   "titulo": "Dia, pôr do sol e noite na ilha",
+   "notas": [
+    "Estradas da ilha arranjadas: já não há edifícios em cima delas",
+    "Praias com pessoas, toalhas e chapéus de sol",
+    "Dia, pôr do sol e noite conforme a hora, com luzes nos postes, edifícios, carros e barcos",
+    "Nas Opções podes escolher a hora da ilha"
+   ],
+   "tamanho": 14762827,
+   "sha256": "d009027de9c8d949b2b8561a2dd4afa6280fb5439e657b28d7435999db6229c4",
+   "partes": [
+    "patches/patch-54.zip"
+   ]
   }
  ]
 }
