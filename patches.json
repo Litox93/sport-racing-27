@@ -1,0 +1,20 @@
+{
+ "jogo": "Sport Racing 27",
+ "patches": [
+  {
+   "numero": 46,
+   "precisa": 45,
+   "titulo": "Atualizações pela Internet",
+   "notas": [
+    "O jogo atualiza-se pela Internet: carrega em Atualizar e ele faz o resto",
+    "Se não quiseres, carrega em Agora não e continua a jogar",
+    "Sem Internet, o jogo abre na mesma"
+   ],
+   "tamanho": 277709,
+   "sha256": "2e7f3a34a3d48b44b5c33eb19909168eec25b42765e110a0d9906d667033d935",
+   "partes": [
+    "patches/patch-46.zip"
+   ]
+  }
+ ]
+}
