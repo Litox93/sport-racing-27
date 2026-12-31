@@ -58,6 +58,20 @@
    "partes": [
     "patches/patch-49.zip"
    ]
+  },
+  {
+   "numero": 50,
+   "precisa": 49,
+   "titulo": "Erros enviados sozinhos",
+   "notas": [
+    "Se quiseres, o jogo envia os erros sozinho, para serem corrigidos",
+    "Só com a tua autorização. Podes mudar quando quiseres em Opções"
+   ],
+   "tamanho": 274664,
+   "sha256": "76ef46fa9a70541a589d45aa3e5d2a50f05323abb4b933e067b32fd224392727",
+   "partes": [
+    "patches/patch-50.zip"
+   ]
   }
  ]
 }
