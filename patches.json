@@ -296,6 +296,21 @@
    "partes": [
     "patches/patch-65.zip"
    ]
+  },
+  {
+   "numero": 66,
+   "precisa": 65,
+   "titulo": "Drift mais solto",
+   "notas": [
+    "Um toque em DERRAPAR chega para a curva toda",
+    "Mais ângulo em todos os carros",
+    "O carro já não para atravessado na pista"
+   ],
+   "tamanho": 300068,
+   "sha256": "d07ebb478900dbdd503524f4cba6fcb3f2954885bca317815e8655139e9b0438",
+   "partes": [
+    "patches/patch-66.zip"
+   ]
   }
  ]
 }
