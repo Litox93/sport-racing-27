@@ -29,6 +29,20 @@
    "partes": [
     "patches/patch-47.zip"
    ]
+  },
+  {
+   "numero": 48,
+   "precisa": 47,
+   "titulo": "Correção do Stand",
+   "notas": [
+    "Já dá para escolher todos os carros no Stand, sem abrir o leitor de música",
+    "Já dá para escolher a marca do fato do piloto"
+   ],
+   "tamanho": 269722,
+   "sha256": "12191a5c3f76ba24dfc51621377db0582400f2f3e9615584345a02ab13daa2d6",
+   "partes": [
+    "patches/patch-48.zip"
+   ]
   }
  ]
 }
