@@ -281,6 +281,21 @@
    "partes": [
     "patches/patch-64.zip"
    ]
+  },
+  {
+   "numero": 65,
+   "precisa": 64,
+   "titulo": "Drift no mapa",
+   "notas": [
+    "Novo sítio DRIFT no lugar do relógio",
+    "Um carro a derrapar flutua por cima",
+    "O globo tem só circuitos de corrida"
+   ],
+   "tamanho": 4538165,
+   "sha256": "137568793768841c7091b137cdceec172d29c665cf8fee4e523d2f45876e8015",
+   "partes": [
+    "patches/patch-65.zip"
+   ]
   }
  ]
 }
