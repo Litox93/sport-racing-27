@@ -131,6 +131,21 @@
    "partes": [
     "patches/patch-54.zip"
    ]
+  },
+  {
+   "numero": 55,
+   "precisa": 54,
+   "titulo": "Lista de novidades arrumada",
+   "notas": [
+    "A lista de novidades já não passa por baixo do botão JOGAR",
+    "Os patches mais novos aparecem primeiro",
+    "No Android, esta correção precisa do APK 55"
+   ],
+   "tamanho": 286696,
+   "sha256": "908a5fe2fc9cb0f34b250565ac14b43de8ecac654f40c7adb2d5b5ec0e4a6f67",
+   "partes": [
+    "patches/patch-55.zip"
+   ]
   }
  ]
 }
