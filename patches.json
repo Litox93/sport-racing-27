@@ -72,6 +72,22 @@
    "partes": [
     "patches/patch-50.zip"
    ]
+  },
+  {
+   "numero": 51,
+   "precisa": 50,
+   "titulo": "O mar ganhou vida",
+   "notas": [
+    "Veleiros, iates, um barco de pesca, lanchas e um ferry à volta da ilha",
+    "De vez em quando passa um cruzeiro",
+    "Gaivotas por cima da ilha e peixes a saltar no mar",
+    "As docas já se veem inteiras"
+   ],
+   "tamanho": 4373583,
+   "sha256": "b78fa21660c38502428ba49e126492fda5159b7a5f3e985e3594da3c2730473c",
+   "partes": [
+    "patches/patch-51.zip"
+   ]
   }
  ]
 }
