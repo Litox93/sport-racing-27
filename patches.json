@@ -252,6 +252,20 @@
    "partes": [
     "patches/patch-62.zip"
    ]
+  },
+  {
+   "numero": 63,
+   "precisa": 62,
+   "titulo": "Edifícios à escala no drift",
+   "notas": [
+    "Edifícios do drift à escala do carro",
+    "Bancadas, público e árvores maiores"
+   ],
+   "tamanho": 299093,
+   "sha256": "c51276377aaabcfabe57eec82e162e78d3774fb4fc47857c105cb528445cdccc",
+   "partes": [
+    "patches/patch-63.zip"
+   ]
   }
  ]
 }
