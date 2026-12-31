@@ -88,6 +88,19 @@
    "partes": [
     "patches/patch-51.zip"
    ]
+  },
+  {
+   "numero": 52,
+   "precisa": 51,
+   "titulo": "Zoom do mapa trocado",
+   "notas": [
+    "No mapa, abre os dedos para aproximar e fecha-os para afastar"
+   ],
+   "tamanho": 277512,
+   "sha256": "8b818d3d3c60cba8f2d5294ad3ee3727fb0cae46e51b955d763d8ee5f28d9048",
+   "partes": [
+    "patches/patch-52.zip"
+   ]
   }
  ]
 }
