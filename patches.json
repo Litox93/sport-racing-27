@@ -222,6 +222,21 @@
    "partes": [
     "patches/patch-60.zip"
    ]
+  },
+  {
+   "numero": 61,
+   "precisa": 60,
+   "titulo": "Drift com câmara no carro",
+   "notas": [
+    "Drift com câmara tipo GoPro no vidro traseiro",
+    "Derrapar ficou fácil: acelera e vira",
+    "Fumo só dos pneus quando o carro derrapa"
+   ],
+   "tamanho": 298161,
+   "sha256": "35fd95b8e8768445e24b7cdb76f46b9a57a10c1792fd6950b20ad28fcc854897",
+   "partes": [
+    "patches/patch-61.zip"
+   ]
   }
  ]
 }
