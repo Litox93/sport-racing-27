@@ -101,6 +101,20 @@
    "partes": [
     "patches/patch-52.zip"
    ]
+  },
+  {
+   "numero": 53,
+   "precisa": 52,
+   "titulo": "Menu iniciar mais limpo",
+   "notas": [
+    "O botão do WhatsApp saiu do menu iniciar",
+    "Em baixo fica só a versão do jogo, em letra pequena"
+   ],
+   "tamanho": 276846,
+   "sha256": "674bbed9aa2395a3455ae7c7c1f12cee438218f02b5b90b52e0d9bb571132745",
+   "partes": [
+    "patches/patch-53.zip"
+   ]
   }
  ]
 }
