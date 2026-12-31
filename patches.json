@@ -237,6 +237,21 @@
    "partes": [
     "patches/patch-61.zip"
    ]
+  },
+  {
+   "numero": 62,
+   "precisa": 61,
+   "titulo": "Drift natural em cada carro",
+   "notas": [
+    "Cada carro derrapa segundo a sua tração",
+    "Traseira: o acelerador segura a derrapagem",
+    "Dianteira: só derrapa com DERRAPAR"
+   ],
+   "tamanho": 298851,
+   "sha256": "89af2d522d646cdddfcdd7969965ede7e59364b4b41201a962f828897dbe9ae5",
+   "partes": [
+    "patches/patch-62.zip"
+   ]
   }
  ]
 }
