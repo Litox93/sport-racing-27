@@ -43,6 +43,21 @@
    "partes": [
     "patches/patch-48.zip"
    ]
+  },
+  {
+   "numero": 49,
+   "precisa": 48,
+   "titulo": "Zoom no mapa",
+   "notas": [
+    "No tablet e telemóvel, afasta e aproxima o mapa com dois dedos",
+    "Arrasta com um dedo para andares pela ilha",
+    "O mapa abre mais afastado e mostra a ilha toda"
+   ],
+   "tamanho": 688347,
+   "sha256": "dd18e105da84ec85e52eb8c9bb2325b4f0c63c88762119138ce59ac2c3000a6e",
+   "partes": [
+    "patches/patch-49.zip"
+   ]
   }
  ]
 }
