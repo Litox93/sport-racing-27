@@ -163,6 +163,21 @@
    "partes": [
     "patches/patch-56.zip"
    ]
+  },
+  {
+   "numero": 57,
+   "precisa": 56,
+   "titulo": "Câmara com perspetiva e sombras",
+   "notas": [
+    "Câmara nova com perspetiva: já se veem as subidas, descidas e curvas inclinadas",
+    "Sombras de edifícios, bancadas, barreiras e árvores, também no telemóvel",
+    "Encostas com luz e sombra mais marcadas"
+   ],
+   "tamanho": 5548757,
+   "sha256": "79b83adec28fb2c9b268ba35e584c3aba5b9b701ca9ef72f8d530063725ea475",
+   "partes": [
+    "patches/patch-57.zip"
+   ]
   }
  ]
 }
