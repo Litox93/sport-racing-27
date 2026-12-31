@@ -146,6 +146,23 @@
    "partes": [
     "patches/patch-55.zip"
    ]
+  },
+  {
+   "numero": 56,
+   "precisa": 55,
+   "titulo": "Relevo real das pistas",
+   "notas": [
+    "As 39 pistas têm agora as subidas e descidas reais",
+    "O carro perde velocidade a subir, ganha a descer e fica leve no topo das lombas",
+    "Curvas inclinadas, como em Zandvoort, Madrid e Indianápolis",
+    "O piso tem irregularidades que se sentem na suspensão",
+    "Com chuva, a pista reflete os carros e o que está à volta"
+   ],
+   "tamanho": 2688370,
+   "sha256": "195453ff1dd31f0ba1a534a305e365d1b3469ca4d1bb76819b2bcb8af09a5e6d",
+   "partes": [
+    "patches/patch-56.zip"
+   ]
   }
  ]
 }
