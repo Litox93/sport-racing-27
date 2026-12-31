@@ -266,6 +266,21 @@
    "partes": [
     "patches/patch-63.zip"
    ]
+  },
+  {
+   "numero": 64,
+   "precisa": 63,
+   "titulo": "Só derrapa com o travão de mão",
+   "notas": [
+    "No drift o carro anda normal",
+    "Só derrapa com DERRAPAR (Espaço no PC)",
+    "Larga o acelerador e volta a andar normal"
+   ],
+   "tamanho": 299079,
+   "sha256": "815593e283b0ad976d5b761184dfd263d9302a28e999a23ab1ac5390bc1ba7be",
+   "partes": [
+    "patches/patch-64.zip"
+   ]
   }
  ]
 }
