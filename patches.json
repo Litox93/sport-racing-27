@@ -192,6 +192,21 @@
    "partes": [
     "patches/patch-58.zip"
    ]
+  },
+  {
+   "numero": 59,
+   "precisa": 58,
+   "titulo": "Cinco tipos de corrida",
+   "notas": [
+    "Corrida Rápida com Circuito, Drag, Sprint, Drift e Contra-relógio",
+    "No Contra-relógio, quando o tempo acaba, o último é eliminado",
+    "O Contra o Tempo saiu do mapa da ilha"
+   ],
+   "tamanho": 293040,
+   "sha256": "c30ce710ac7100d21d58ddced726833d11bbb615491d6349a564644cb74aa410",
+   "partes": [
+    "patches/patch-59.zip"
+   ]
   }
  ]
 }
