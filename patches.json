@@ -178,6 +178,20 @@
    "partes": [
     "patches/patch-57.zip"
    ]
+  },
+  {
+   "numero": 58,
+   "precisa": 57,
+   "titulo": "A tua foto na carta de condução",
+   "notas": [
+    "Toca na foto do cartão e põe a tua fotografia",
+    "Podes movê-la, aproximá-la, trocá-la ou apagá-la"
+   ],
+   "tamanho": 287563,
+   "sha256": "93caad46f18cf31e4e181fd51f9393079b1ed696bf0eb84d5bf1e9e6092cc07d",
+   "partes": [
+    "patches/patch-58.zip"
+   ]
   }
  ]
 }
