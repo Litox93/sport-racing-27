@@ -15,6 +15,20 @@
    "partes": [
     "patches/patch-46.zip"
    ]
+  },
+  {
+   "numero": 47,
+   "precisa": 46,
+   "titulo": "Feedback por WhatsApp",
+   "notas": [
+    "Botão novo no menu iniciar: Enviar feedback por WhatsApp",
+    "A mensagem já abre com o patch e o aparelho: é só escreveres a tua opinião"
+   ],
+   "tamanho": 269702,
+   "sha256": "42bf6b428d9a270b138feaff11efab3408a6f3380a0741efe19c0ee4b163c812",
+   "partes": [
+    "patches/patch-47.zip"
+   ]
   }
  ]
 }
