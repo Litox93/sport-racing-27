@@ -311,6 +311,21 @@
    "partes": [
     "patches/patch-66.zip"
    ]
+  },
+  {
+   "numero": 67,
+   "precisa": 66,
+   "titulo": "Drift a dois",
+   "notas": [
+    "Drift contra amigos: online ou Wi-Fi, até 6",
+    "Drift para 2 no mesmo PC, ecrã dividido",
+    "Ganha quem fizer mais pontos"
+   ],
+   "tamanho": 302785,
+   "sha256": "dc0acb94f149d23bc0c4b2cd11fa848bd64a9b0f27bf649280344870a460e8cf",
+   "partes": [
+    "patches/patch-67.zip"
+   ]
   }
  ]
 }
