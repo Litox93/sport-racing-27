@@ -513,6 +513,20 @@
    "partes": [
     "patches/patch-80.zip"
    ]
+  },
+  {
+   "numero": 81,
+   "precisa": 80,
+   "titulo": "Luz real no Litos Bank",
+   "notas": [
+    "O Litos Bank está agora fotorrealista",
+    "A luz do sol entra pelas janelas, com sombras e reflexos, de dia, ao pôr do sol e à noite"
+   ],
+   "tamanho": 10243402,
+   "sha256": "491f02d791f1dfaca05652393925eb42eb949db23a5d4b95b4d9a3c9c33e0de6",
+   "partes": [
+    "patches/patch-81.zip"
+   ]
   }
  ]
 }
