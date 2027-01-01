@@ -398,6 +398,21 @@
    "partes": [
     "patches/patch-72.zip"
    ]
+  },
+  {
+   "numero": 73,
+   "precisa": 72,
+   "titulo": "Menus arredondados e botões novos",
+   "notas": [
+    "Menus novos, mais arredondados",
+    "Os botões parecem mesmo botões e descem quando carregas",
+    "Vibração nos botões: liga ou desliga em Opções, Controlos"
+   ],
+   "tamanho": 315799,
+   "sha256": "8535953bebf397da4572c3bdf49739ede3f16a6e16a21cff4630469dfc491bc9",
+   "partes": [
+    "patches/patch-73.zip"
+   ]
   }
  ]
 }
