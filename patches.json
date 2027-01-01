@@ -353,6 +353,21 @@
    "partes": [
     "patches/patch-69.zip"
    ]
+  },
+  {
+   "numero": 70,
+   "precisa": 69,
+   "titulo": "Luzes e reflexos",
+   "notas": [
+    "Reflexos novos na pintura dos carros e na pista molhada",
+    "Faróis, luzes de travão e candeeiros a brilhar",
+    "Feixes de luz à noite, com nevoeiro e com chuva"
+   ],
+   "tamanho": 315444,
+   "sha256": "83823a73af9038445c44ae1440a1e890f2040b1a21b819fd2fa1b5b341af5e29",
+   "partes": [
+    "patches/patch-70.zip"
+   ]
   }
  ]
 }
