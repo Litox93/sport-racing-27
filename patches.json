@@ -427,6 +427,21 @@
    "partes": [
     "patches/patch-74.zip"
    ]
+  },
+  {
+   "numero": 75,
+   "precisa": 74,
+   "titulo": "Mapa mais limpo e luzes corrigidas",
+   "notas": [
+    "Mapa mais limpo: saíram a legenda, o Guardar e os Créditos",
+    "O Guardar está agora nas Opções",
+    "Luzes dos carros no sítio certo, sem se descolarem nas curvas"
+   ],
+   "tamanho": 320798,
+   "sha256": "0573546808033b6871a68b53201af62827614dc33abc13df9d7e10c74578fe17",
+   "partes": [
+    "patches/patch-75.zip"
+   ]
   }
  ]
 }
