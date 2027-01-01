@@ -442,6 +442,20 @@
    "partes": [
     "patches/patch-75.zip"
    ]
+  },
+  {
+   "numero": 76,
+   "precisa": 75,
+   "titulo": "Mapa mais leve nos tablets",
+   "notas": [
+    "Mapa mais leve e fluido nos tablets",
+    "Atualizar jogo: saiu o botão de instalar de um ficheiro"
+   ],
+   "tamanho": 321868,
+   "sha256": "d40e5730d542e343da834d004a1c6b0ba944487b3e84e639de39f1bfa0173714",
+   "partes": [
+    "patches/patch-76.zip"
+   ]
   }
  ]
 }
