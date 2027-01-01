@@ -500,6 +500,19 @@
    "partes": [
     "patches/patch-79.zip"
    ]
+  },
+  {
+   "numero": 80,
+   "precisa": 79,
+   "titulo": "Capacete na mão",
+   "notas": [
+    "Litos Bank: o capacete vai bem seguro na mão do piloto"
+   ],
+   "tamanho": 341796,
+   "sha256": "104609045d4f37688d5c9060f84573f712378871204fc1ab92706a52fd84da5c",
+   "partes": [
+    "patches/patch-80.zip"
+   ]
   }
  ]
 }
