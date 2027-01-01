@@ -486,6 +486,20 @@
    "partes": [
     "patches/patch-78.zip"
    ]
+  },
+  {
+   "numero": 79,
+   "precisa": 78,
+   "titulo": "Menu do piloto novo",
+   "notas": [
+    "Menu do piloto novo: piloto em grande e tudo o que podes mudar numa barra em baixo",
+    "Botão Sorte: escolhe por ti ao acaso a parte que estiver aberta"
+   ],
+   "tamanho": 341728,
+   "sha256": "2c58033280264a15ed1c1217ab2d3e217be7b91718b251aec686619b8266151f",
+   "partes": [
+    "patches/patch-79.zip"
+   ]
   }
  ]
 }
