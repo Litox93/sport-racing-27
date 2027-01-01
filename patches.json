@@ -456,6 +456,22 @@
    "partes": [
     "patches/patch-76.zip"
    ]
+  },
+  {
+   "numero": 77,
+   "precisa": 76,
+   "titulo": "Litos Bank e comandos",
+   "notas": [
+    "Litos Bank: entra, anda pelo banco e pede um crédito",
+    "Joga com o comando da Xbox ou da PlayStation 5: escolhe em Opções, Controlos",
+    "Corrigir ficheiros: verifica o jogo e repõe os patches em falta",
+    "Jogar entra logo no mapa e os perfis novos criam-se em Pilotos"
+   ],
+   "tamanho": 2317928,
+   "sha256": "3d4ca77e5812864374cea0154c283432ec26756378942e602dc09727312c2c58",
+   "partes": [
+    "patches/patch-77.zip"
+   ]
   }
  ]
 }
