@@ -383,6 +383,21 @@
    "partes": [
     "patches/patch-71.zip"
    ]
+  },
+  {
+   "numero": 72,
+   "precisa": 71,
+   "titulo": "Luz em cada edifício",
+   "notas": [
+    "Cada edifício tem agora a luz certa: claro do lado do sol, escuro do lado da sombra",
+    "Gráficos Ultra: a sombra já não anda atrás do carro, e as cores ficaram certas",
+    "Gráficos Ultra à noite: edifícios e bancadas junto à pista têm luz própria"
+   ],
+   "tamanho": 316192,
+   "sha256": "ac2929accecd19bcf5b4c492608a9a5206be7840298d68c257e8a2de1d82a289",
+   "partes": [
+    "patches/patch-72.zip"
+   ]
   }
  ]
 }
