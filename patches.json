@@ -326,6 +326,19 @@
    "partes": [
     "patches/patch-67.zip"
    ]
+  },
+  {
+   "numero": 68,
+   "precisa": 67,
+   "titulo": "Página do drift mais simples",
+   "notas": [
+    "A página do DRIFT mostra só as opções do drift"
+   ],
+   "tamanho": 302696,
+   "sha256": "e936ec7316e99c8a8f8614ef9bebeca5b4bf98ad60a472401e87e5b36e70a611",
+   "partes": [
+    "patches/patch-68.zip"
+   ]
   }
  ]
 }
