@@ -472,6 +472,20 @@
    "partes": [
     "patches/patch-77.zip"
    ]
+  },
+  {
+   "numero": 78,
+   "precisa": 77,
+   "titulo": "Vídeo de abertura novo",
+   "notas": [
+    "Vídeo de abertura novo, com a ilha, o banco, os pilotos e as corridas do jogo",
+    "Carta de condução: se o telemóvel não abrir a galeria, há um botão para descarregar o jogo"
+   ],
+   "tamanho": 93664869,
+   "sha256": "e0132e79569bab6e1a8c008d5529ccbb3277166516ad89e94a6595c3b4e57102",
+   "partes": [
+    "patches/patch-78.zip"
+   ]
   }
  ]
 }
