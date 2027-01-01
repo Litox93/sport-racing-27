@@ -413,6 +413,20 @@
    "partes": [
     "patches/patch-73.zip"
    ]
+  },
+  {
+   "numero": 74,
+   "precisa": 73,
+   "titulo": "Perfis novos com vídeo e carro em 3D",
+   "notas": [
+    "Perfis com menu novo, com o carro em 3D atrás do piloto",
+    "Corrida do teu carro em vídeo no fundo dos perfis"
+   ],
+   "tamanho": 319600,
+   "sha256": "ac1940d30c3093bd0028c2daedd783f01e20a20041236ac47bc4270f84df9b4b",
+   "partes": [
+    "patches/patch-74.zip"
+   ]
   }
  ]
 }
