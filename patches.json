@@ -339,6 +339,20 @@
    "partes": [
     "patches/patch-68.zip"
    ]
+  },
+  {
+   "numero": 69,
+   "precisa": 68,
+   "titulo": "Carros dos menus mais nítidos",
+   "notas": [
+    "Carros de trás nítidos, sem quadradinhos",
+    "Cores certas em todos os telemóveis"
+   ],
+   "tamanho": 306470,
+   "sha256": "9c9de094abb96da4778c9f978833961f36dfbe0b9eabe1b05bc0850316063e00",
+   "partes": [
+    "patches/patch-69.zip"
+   ]
   }
  ]
 }
