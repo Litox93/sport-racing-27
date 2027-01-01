@@ -368,6 +368,21 @@
    "partes": [
     "patches/patch-70.zip"
    ]
+  },
+  {
+   "numero": 71,
+   "precisa": 70,
+   "titulo": "Gráficos Ultra",
+   "notas": [
+    "Gráficos Ultra: ligados no PC, e nas Opções para quem quiser experimentar no telemóvel",
+    "Raios de sol e reflexo do sol na lente, no drift",
+    "Sombras mais suaves"
+   ],
+   "tamanho": 312256,
+   "sha256": "7cc776cdeaa1233711d0a3d1e926c809cf357775e866c5c0a0fa0cfa15a9e8ba",
+   "partes": [
+    "patches/patch-71.zip"
+   ]
   }
  ]
 }
