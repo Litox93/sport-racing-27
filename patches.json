@@ -661,6 +661,27 @@
     8388608,
     1854794
    ]
+  },
+  {
+   "numero": 82,
+   "precisa": 81,
+   "titulo": "O Litos Bank ganha vida",
+   "notas": [
+    "Os funcionários mexem-se, falam, sorriem e olham para ti",
+    "Seguranças na saída e nos balcões, e câmaras de vigilância que te seguem",
+    "Balcões e interior novos, como num banco a sério",
+    "Atualizar: se a ligação falhar, o jogo tenta outra vez sozinho"
+   ],
+   "tamanho": 10410829,
+   "sha256": "2f0ce67c491cb6de492d20173c56e6c2e32f7fb35bb2e7ced37d3c3eb86e1d09",
+   "partes": [
+    "patches/patch-82-p01.zip",
+    "patches/patch-82-p02.zip"
+   ],
+   "tamanhos": [
+    8388608,
+    2022221
+   ]
   }
  ]
 }
