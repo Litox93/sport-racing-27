@@ -682,6 +682,24 @@
     8388608,
     2022221
    ]
+  },
+  {
+   "numero": 83,
+   "precisa": 82,
+   "titulo": "Detalhe em todo o lado",
+   "notas": [
+    "Estrada, relva, muros, rochas e água com mais detalhe ao perto",
+    "Marcas de travagem com riscos de borracha, e pó nos pneus e nas jantes",
+    "Atualizar jogo: a barra da descarga aparece logo que carregas"
+   ],
+   "tamanho": 387205,
+   "sha256": "d72ae6c04affb0e4b6b49de8cf23b8a6d6c18c19f5b4b101a8ab14ac8f7fdab0",
+   "partes": [
+    "patches/patch-83.zip"
+   ],
+   "tamanhos": [
+    387205
+   ]
   }
  ]
 }
