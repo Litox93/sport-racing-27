@@ -14,6 +14,9 @@
    "sha256": "2e7f3a34a3d48b44b5c33eb19909168eec25b42765e110a0d9906d667033d935",
    "partes": [
     "patches/patch-46.zip"
+   ],
+   "tamanhos": [
+    277709
    ]
   },
   {
@@ -28,6 +31,9 @@
    "sha256": "42bf6b428d9a270b138feaff11efab3408a6f3380a0741efe19c0ee4b163c812",
    "partes": [
     "patches/patch-47.zip"
+   ],
+   "tamanhos": [
+    269702
    ]
   },
   {
@@ -42,6 +48,9 @@
    "sha256": "12191a5c3f76ba24dfc51621377db0582400f2f3e9615584345a02ab13daa2d6",
    "partes": [
     "patches/patch-48.zip"
+   ],
+   "tamanhos": [
+    269722
    ]
   },
   {
@@ -57,6 +66,9 @@
    "sha256": "dd18e105da84ec85e52eb8c9bb2325b4f0c63c88762119138ce59ac2c3000a6e",
    "partes": [
     "patches/patch-49.zip"
+   ],
+   "tamanhos": [
+    688347
    ]
   },
   {
@@ -71,6 +83,9 @@
    "sha256": "76ef46fa9a70541a589d45aa3e5d2a50f05323abb4b933e067b32fd224392727",
    "partes": [
     "patches/patch-50.zip"
+   ],
+   "tamanhos": [
+    274664
    ]
   },
   {
@@ -87,6 +102,9 @@
    "sha256": "b78fa21660c38502428ba49e126492fda5159b7a5f3e985e3594da3c2730473c",
    "partes": [
     "patches/patch-51.zip"
+   ],
+   "tamanhos": [
+    4373583
    ]
   },
   {
@@ -100,6 +118,9 @@
    "sha256": "8b818d3d3c60cba8f2d5294ad3ee3727fb0cae46e51b955d763d8ee5f28d9048",
    "partes": [
     "patches/patch-52.zip"
+   ],
+   "tamanhos": [
+    277512
    ]
   },
   {
@@ -114,6 +135,9 @@
    "sha256": "674bbed9aa2395a3455ae7c7c1f12cee438218f02b5b90b52e0d9bb571132745",
    "partes": [
     "patches/patch-53.zip"
+   ],
+   "tamanhos": [
+    276846
    ]
   },
   {
@@ -129,7 +153,12 @@
    "tamanho": 14762827,
    "sha256": "d009027de9c8d949b2b8561a2dd4afa6280fb5439e657b28d7435999db6229c4",
    "partes": [
-    "patches/patch-54.zip"
+    "patches/patch-54-p01.zip",
+    "patches/patch-54-p02.zip"
+   ],
+   "tamanhos": [
+    8388608,
+    6374219
    ]
   },
   {
@@ -145,6 +174,9 @@
    "sha256": "908a5fe2fc9cb0f34b250565ac14b43de8ecac654f40c7adb2d5b5ec0e4a6f67",
    "partes": [
     "patches/patch-55.zip"
+   ],
+   "tamanhos": [
+    286696
    ]
   },
   {
@@ -162,6 +194,9 @@
    "sha256": "195453ff1dd31f0ba1a534a305e365d1b3469ca4d1bb76819b2bcb8af09a5e6d",
    "partes": [
     "patches/patch-56.zip"
+   ],
+   "tamanhos": [
+    2688370
    ]
   },
   {
@@ -177,6 +212,9 @@
    "sha256": "79b83adec28fb2c9b268ba35e584c3aba5b9b701ca9ef72f8d530063725ea475",
    "partes": [
     "patches/patch-57.zip"
+   ],
+   "tamanhos": [
+    5548757
    ]
   },
   {
@@ -191,6 +229,9 @@
    "sha256": "93caad46f18cf31e4e181fd51f9393079b1ed696bf0eb84d5bf1e9e6092cc07d",
    "partes": [
     "patches/patch-58.zip"
+   ],
+   "tamanhos": [
+    287563
    ]
   },
   {
@@ -206,6 +247,9 @@
    "sha256": "c30ce710ac7100d21d58ddced726833d11bbb615491d6349a564644cb74aa410",
    "partes": [
     "patches/patch-59.zip"
+   ],
+   "tamanhos": [
+    293040
    ]
   },
   {
@@ -221,6 +265,9 @@
    "sha256": "91d93130297483999e654f056d9b97135a6b63a9f0955968dfdca653b4b8fde2",
    "partes": [
     "patches/patch-60.zip"
+   ],
+   "tamanhos": [
+    3665469
    ]
   },
   {
@@ -236,6 +283,9 @@
    "sha256": "35fd95b8e8768445e24b7cdb76f46b9a57a10c1792fd6950b20ad28fcc854897",
    "partes": [
     "patches/patch-61.zip"
+   ],
+   "tamanhos": [
+    298161
    ]
   },
   {
@@ -251,6 +301,9 @@
    "sha256": "89af2d522d646cdddfcdd7969965ede7e59364b4b41201a962f828897dbe9ae5",
    "partes": [
     "patches/patch-62.zip"
+   ],
+   "tamanhos": [
+    298851
    ]
   },
   {
@@ -265,6 +318,9 @@
    "sha256": "c51276377aaabcfabe57eec82e162e78d3774fb4fc47857c105cb528445cdccc",
    "partes": [
     "patches/patch-63.zip"
+   ],
+   "tamanhos": [
+    299093
    ]
   },
   {
@@ -280,6 +336,9 @@
    "sha256": "815593e283b0ad976d5b761184dfd263d9302a28e999a23ab1ac5390bc1ba7be",
    "partes": [
     "patches/patch-64.zip"
+   ],
+   "tamanhos": [
+    299079
    ]
   },
   {
@@ -295,6 +354,9 @@
    "sha256": "137568793768841c7091b137cdceec172d29c665cf8fee4e523d2f45876e8015",
    "partes": [
     "patches/patch-65.zip"
+   ],
+   "tamanhos": [
+    4538165
    ]
   },
   {
@@ -310,6 +372,9 @@
    "sha256": "d07ebb478900dbdd503524f4cba6fcb3f2954885bca317815e8655139e9b0438",
    "partes": [
     "patches/patch-66.zip"
+   ],
+   "tamanhos": [
+    300068
    ]
   },
   {
@@ -325,6 +390,9 @@
    "sha256": "dc0acb94f149d23bc0c4b2cd11fa848bd64a9b0f27bf649280344870a460e8cf",
    "partes": [
     "patches/patch-67.zip"
+   ],
+   "tamanhos": [
+    302785
    ]
   },
   {
@@ -338,6 +406,9 @@
    "sha256": "e936ec7316e99c8a8f8614ef9bebeca5b4bf98ad60a472401e87e5b36e70a611",
    "partes": [
     "patches/patch-68.zip"
+   ],
+   "tamanhos": [
+    302696
    ]
   },
   {
@@ -352,6 +423,9 @@
    "sha256": "9c9de094abb96da4778c9f978833961f36dfbe0b9eabe1b05bc0850316063e00",
    "partes": [
     "patches/patch-69.zip"
+   ],
+   "tamanhos": [
+    306470
    ]
   },
   {
@@ -367,6 +441,9 @@
    "sha256": "83823a73af9038445c44ae1440a1e890f2040b1a21b819fd2fa1b5b341af5e29",
    "partes": [
     "patches/patch-70.zip"
+   ],
+   "tamanhos": [
+    315444
    ]
   },
   {
@@ -382,6 +459,9 @@
    "sha256": "7cc776cdeaa1233711d0a3d1e926c809cf357775e866c5c0a0fa0cfa15a9e8ba",
    "partes": [
     "patches/patch-71.zip"
+   ],
+   "tamanhos": [
+    312256
    ]
   },
   {
@@ -397,6 +477,9 @@
    "sha256": "ac2929accecd19bcf5b4c492608a9a5206be7840298d68c257e8a2de1d82a289",
    "partes": [
     "patches/patch-72.zip"
+   ],
+   "tamanhos": [
+    316192
    ]
   },
   {
@@ -412,6 +495,9 @@
    "sha256": "8535953bebf397da4572c3bdf49739ede3f16a6e16a21cff4630469dfc491bc9",
    "partes": [
     "patches/patch-73.zip"
+   ],
+   "tamanhos": [
+    315799
    ]
   },
   {
@@ -426,6 +512,9 @@
    "sha256": "ac1940d30c3093bd0028c2daedd783f01e20a20041236ac47bc4270f84df9b4b",
    "partes": [
     "patches/patch-74.zip"
+   ],
+   "tamanhos": [
+    319600
    ]
   },
   {
@@ -441,6 +530,9 @@
    "sha256": "0573546808033b6871a68b53201af62827614dc33abc13df9d7e10c74578fe17",
    "partes": [
     "patches/patch-75.zip"
+   ],
+   "tamanhos": [
+    320798
    ]
   },
   {
@@ -455,6 +547,9 @@
    "sha256": "d40e5730d542e343da834d004a1c6b0ba944487b3e84e639de39f1bfa0173714",
    "partes": [
     "patches/patch-76.zip"
+   ],
+   "tamanhos": [
+    321868
    ]
   },
   {
@@ -471,6 +566,9 @@
    "sha256": "3d4ca77e5812864374cea0154c283432ec26756378942e602dc09727312c2c58",
    "partes": [
     "patches/patch-77.zip"
+   ],
+   "tamanhos": [
+    2317928
    ]
   },
   {
@@ -484,7 +582,32 @@
    "tamanho": 93664869,
    "sha256": "e0132e79569bab6e1a8c008d5529ccbb3277166516ad89e94a6595c3b4e57102",
    "partes": [
-    "patches/patch-78.zip"
+    "patches/patch-78-p01.zip",
+    "patches/patch-78-p02.zip",
+    "patches/patch-78-p03.zip",
+    "patches/patch-78-p04.zip",
+    "patches/patch-78-p05.zip",
+    "patches/patch-78-p06.zip",
+    "patches/patch-78-p07.zip",
+    "patches/patch-78-p08.zip",
+    "patches/patch-78-p09.zip",
+    "patches/patch-78-p10.zip",
+    "patches/patch-78-p11.zip",
+    "patches/patch-78-p12.zip"
+   ],
+   "tamanhos": [
+    8388608,
+    8388608,
+    8388608,
+    8388608,
+    8388608,
+    8388608,
+    8388608,
+    8388608,
+    8388608,
+    8388608,
+    8388608,
+    1390181
    ]
   },
   {
@@ -499,6 +622,9 @@
    "sha256": "2c58033280264a15ed1c1217ab2d3e217be7b91718b251aec686619b8266151f",
    "partes": [
     "patches/patch-79.zip"
+   ],
+   "tamanhos": [
+    341728
    ]
   },
   {
@@ -512,6 +638,9 @@
    "sha256": "104609045d4f37688d5c9060f84573f712378871204fc1ab92706a52fd84da5c",
    "partes": [
     "patches/patch-80.zip"
+   ],
+   "tamanhos": [
+    341796
    ]
   },
   {
@@ -525,7 +654,12 @@
    "tamanho": 10243402,
    "sha256": "491f02d791f1dfaca05652393925eb42eb949db23a5d4b95b4d9a3c9c33e0de6",
    "partes": [
-    "patches/patch-81.zip"
+    "patches/patch-81-p01.zip",
+    "patches/patch-81-p02.zip"
+   ],
+   "tamanhos": [
+    8388608,
+    1854794
    ]
   }
  ]
